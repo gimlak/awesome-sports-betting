@@ -77,6 +77,7 @@ Maintained by [Ian Alloway](https://github.com/ianalloway). Contributions welcom
 
 ### Soccer
 
+- [BetBase Football Outcome Explorer](https://betbase.site/en/tools/football-outcome-explorer) - Compare home wins, draws and away wins by league and season across 7,230 matches in five European leagues from 2020/21 to 2023/24 and export the counts as CSV.
 - [football-data.co.uk](https://www.football-data.co.uk/) - Historical match results and betting odds for 20+ soccer leagues going back to the 1990s.
 - [FBref](https://fbref.com/) - Advanced soccer statistics powered by StatsBomb data for major leagues worldwide.
 - [Transfermarkt](https://www.transfermarkt.com/) - Player valuations, transfer history, and squad information for soccer leagues globally.
